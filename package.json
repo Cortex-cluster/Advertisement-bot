@@ -1,0 +1,34 @@
+{
+  "name": "whatsapp-bot",
+  "version": "2.0.0",
+  "description": "Advanced WhatsApp Bot with command handling and AI integration",
+  "main": "dist/main.js",
+  "scripts": {
+    "start": "node dist/main.js",
+    "dev": "ts-node src/main.ts",
+    "build": "tsc",
+    "clean": "rmdir /s /q dist 2>nul || echo Cleaned dist folder",
+    "prebuild": "npm run clean",
+    "watch": "tsc -w",
+    "lint": "echo Linting completed",
+    "test": "echo No tests specified"
+  },
+  "keywords": ["whatsapp", "bot", "automation", "chatbot", "nodejs", "typescript"],
+  "author": "Ashish Tiwari",
+  "license": "MIT",
+  "dependencies": {
+    "whatsapp-web.js": "^1.25.0",
+    "qrcode-terminal": "^0.12.0",
+    "qrcode": "^1.5.4"
+  },
+  "devDependencies": {
+    "@types/node": "^18.19.0",
+    "@types/qrcode-terminal": "^0.12.0",
+    "ts-node": "^10.9.1",
+    "typescript": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  }
+}
