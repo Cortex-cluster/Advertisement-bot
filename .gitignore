@@ -15,10 +15,11 @@ build/
 .env.test.local
 .env.production.local
 
-# WhatsApp WebJS auth and cache folders
-.wwebjs_auth/
-.wwebjs_cache/
-sessions/
+# WhatsApp session and sensitive data
+session.json
+data/gemini_keys.json
+data/processed_numbers.json
+data/advertisement_message.txt
 
 # Chat file storage
 chat_files/

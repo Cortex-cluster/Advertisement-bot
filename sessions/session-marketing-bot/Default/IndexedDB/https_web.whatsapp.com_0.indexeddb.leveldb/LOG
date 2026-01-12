@@ -1,0 +1,15 @@
+2025/12/31-17:58:25.183 3c94 Reusing MANIFEST C:\Ashish-Tiwari\Projects\wb-bot\sessions\session-marketing-bot\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/12/31-17:58:25.183 3c94 Recovering log #89
+2025/12/31-17:58:25.227 3c94 Reusing old log C:\Ashish-Tiwari\Projects\wb-bot\sessions\session-marketing-bot\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/000089.log 
+2025/12/31-17:58:25.227 3c94 Delete type=2 #86
+2025/12/31-17:58:25.227 3c94 Delete type=2 #87
+2025/12/31-17:58:25.227 3c94 Delete type=2 #90
+2025/12/31-17:58:27.125 16c8 Level-0 table #95: started
+2025/12/31-17:58:27.135 16c8 Level-0 table #95: 228026 bytes OK
+2025/12/31-17:58:27.136 16c8 Delete type=0 #89
+2025/12/31-17:58:27.137 16c8 Manual compaction at level-0 from '\x00\x1c\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x1d\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/12/31-17:58:27.241 16c8 Compacting 1@1 + 2@2 files
+2025/12/31-17:58:27.347 16c8 Generated table #96@1: 52328 keys, 2212918 bytes
+2025/12/31-17:58:27.412 16c8 Generated table #97@1: 26828 keys, 1436467 bytes
+2025/12/31-17:58:27.412 16c8 Compacted 1@1 + 2@2 files => 3649385 bytes
+2025/12/31-17:58:27.413 16c8 compacted to: files[ 0 0 2 0 0 0 0 ]

@@ -44,9 +44,9 @@ export class GeminiService {
           lastUsed: key.lastUsed || new Date().toISOString().split('T')[0],
         }));
       } else {
-        // Initialize with the provided API key
+        // Initialize with the provided API key - REPLACE WITH YOUR GEMINI API KEY
         this.apiKeys = [{
-          key: 'AIzaSyCQRYg3pS7nFfOdqbll3oXXaX2SxxE1QHU',
+          key: 'YOUR_GEMINI_API_KEY_HERE',
           requestsToday: 0,
           lastUsed: new Date().toISOString().split('T')[0],
         }];
@@ -55,9 +55,9 @@ export class GeminiService {
       Logger.info(`Loaded ${this.apiKeys.length} Gemini API keys`);
     } catch (error) {
       Logger.error('Error loading Gemini API keys', error);
-      // Fallback to default key
+      // Fallback to default key - REPLACE WITH YOUR GEMINI API KEY
       this.apiKeys = [{
-        key: 'AIzaSyCQRYg3pS7nFfOdqbll3oXXaX2SxxE1QHU',
+        key: 'YOUR_GEMINI_API_KEY_HERE',
         requestsToday: 0,
         lastUsed: new Date().toISOString().split('T')[0],
       }];
@@ -111,7 +111,7 @@ export class GeminiService {
       const apiKeyInfo = this.getAvailableApiKey();
       if (!apiKeyInfo) {
         Logger.warn('All Gemini API keys exhausted for today');
-        return 'I apologize, but I\'m currently experiencing high demand. Please contact our team directly at 9319444599 for immediate assistance.';
+        return 'I apologize, but I\'m currently experiencing high demand. Please contact our team directly at 99999999999 for immediate assistance.';
       }
 
       const prompt = `${config.SYSTEM_PROMPT}\n\n${chatHistory}\n\nUser: ${userMessage}\n\nAssistant:`;

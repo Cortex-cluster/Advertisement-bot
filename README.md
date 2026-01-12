@@ -63,9 +63,9 @@ Create a file at `./data/target_numbers.json` with your marketing targets:
 
 ```json
 [
-  "9319444599",
-  "9876543210",
-  "9123456789"
+  "99999999999",
+  "99999999998",
+  "99999999997"
 ]
 ```
 
@@ -76,16 +76,16 @@ Create a file at `./data/target_numbers.json` with your marketing targets:
 Create a file at `./data/advertisement_message.txt`:
 
 ```
-🏥 Holter Monitor Rental - Just ₹600!
+🏥 Your Service Announcement
 
-✅ No technician required
-✅ Expert-generated reports
-✅ 1-year warranty even on rentals
-✅ Hospital-quality reports
+✅ Quality service
+✅ Expert team
+✅ 1-year warranty
+✅ Professional support
 
-📞 Contact Ashish Tiwari: 9319444599
+📞 Contact: Example Name: 99999999999
 
-For bookings and more info, visit our website!
+For more info, reach out to us!
 ```
 
 #### Customize Configuration
@@ -228,9 +228,9 @@ Key configuration variables in `src/config/config.ts`:
 | `GEMINI_MODEL`          | `gemini-2.5-flash` | AI model to use                   |
 | `GEMINI_MAX_TOKENS`     | `1000`             | Max response tokens               |
 | `GEMINI_DAILY_LIMIT`    | `1500`             | Daily API request limit           |
-| `COMPANY_NAME`          | `Antmedical`       | Your company name                 |
-| `CONTACT_PERSON`        | `Ashish Tiwari`    | Primary contact name              |
-| `CONTACT_NUMBER`        | `9319444599`       | Contact phone number              |
+| `COMPANY_NAME`          | `Example Company`  | Your company name                 |
+| `CONTACT_PERSON`        | `Example Name`     | Primary contact name              |
+| `CONTACT_NUMBER`        | `99999999999`      | Contact phone number              |
 
 ## 🐛 Troubleshooting
 
@@ -294,12 +294,12 @@ Check `./data/processed_numbers.json` for campaign results:
 
 ```json
 {
-  "9319444599": {
+  "99999999999": {
     "sent": true,
     "timestamp": 1234567890,
     "error": null
   },
-  "9876543210": {
+  "99999999998": {
     "sent": false,
     "timestamp": 1234567891,
     "error": "Number not registered on WhatsApp"
@@ -373,7 +373,7 @@ For issues, questions, or suggestions:
 1. Check the **Troubleshooting** section above
 2. Review existing GitHub issues
 3. Create a new issue with detailed description and logs
-4. For urgent support: Contact **Ashish Tiwari** at **9319444599**
+4. For urgent support: Check the project issues section or contact the project maintainer
 
 ## 🚀 Roadmap
 
@@ -422,16 +422,8 @@ This bot is perfect for:
 
 ---
 
-**Made with ❤️ for Antmedical**
+**Made with ❤️ by Your Team**
 
 **Automated WhatsApp marketing with AI-powered customer engagement**
 
-For Holter Monitor rental services and medical equipment distribution
-
-**Contact**: Ashish Tiwari | 📱 9319444599
-
----
-
-**Last Updated**: January 2026
-**Version**: 2.0.0
-**Status**: Production Ready ✅
+**Version**: 2.0.0 | **Status**: Production Ready ✅
